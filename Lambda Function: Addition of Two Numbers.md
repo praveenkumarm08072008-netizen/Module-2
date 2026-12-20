@@ -17,6 +17,7 @@ print(f(a, b))
 ```
 
 ## Output
+<img width="662" height="112" alt="Screenshot 2026-12-20 165427" src="https://github.com/user-attachments/assets/bc4c4860-25d9-462c-a46c-c834acf44aaa" />
 
 ## Result
-Thus,the given program executed Successfuly.
+Thus,the given program is executed Successfully.
