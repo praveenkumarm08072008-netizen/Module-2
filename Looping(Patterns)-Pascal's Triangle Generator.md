@@ -24,12 +24,21 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 5. Print all rows of Pascal’s Triangle.
 6. End the program.
 
----
-
 ## 🧪 Program
-Add Code Here
+```
+n = int(input())
+for i in range(n):
+    print(" " * (n - i), end="")
+    for j in range(i + 1):
+        val = 1
+        for k in range(j):
+            val = val * (i - k) // (k + 1)
+        print(val, end=" ")
+    print()
+```
 
 ## Sample Output
 
 ## Result
+Thus,the given program executed Successfully.
 
