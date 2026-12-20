@@ -38,7 +38,9 @@ for i in range(n):
 ```
 
 ## Sample Output
+<img width="663" height="197" alt="Screenshot 2026-12-20 165441" src="https://github.com/user-attachments/assets/b242ed7c-016d-4a83-9608-e0543ca368b0" />
+
 
 ## Result
-Thus,the given program executed Successfully.
+Thus,the given program is executed Successfully.
 
