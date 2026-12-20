@@ -15,6 +15,8 @@ print(bin(a))
 ```
 
 ## Output
+<img width="672" height="71" alt="Screenshot 2026-12-20 165333" src="https://github.com/user-attachments/assets/301b602f-ef5e-469b-aba7-41e420986c7e" />
+
 
 ## Result
-Thus,the given program executed Successfully.
+Thus,the given program is executed Successfully.
