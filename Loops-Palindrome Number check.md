@@ -29,6 +29,6 @@ else:
     print("Not Palindrome")
 ```
 ## Output
-Thus,the given executed Successfuly.
+Thus,the given program executed Successfully.
 
 ## Result
