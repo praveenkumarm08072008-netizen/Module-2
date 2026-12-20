@@ -29,6 +29,9 @@ else:
     print("Not Palindrome")
 ```
 ## Output
-Thus,the given program executed Successfully.
+<img width="686" height="80" alt="Screenshot 2026-12-20 165452" src="https://github.com/user-attachments/assets/c78d9a4e-1f1c-4bbd-9412-cde860e4d5f0" />
+
 
 ## Result
+Thus,the given program is executed Successfully.
+
