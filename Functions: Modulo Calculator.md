@@ -20,6 +20,8 @@ result(a, b)
 ```
 
 ## Output
+<img width="671" height="107" alt="Screenshot 2026-12-20 165359" src="https://github.com/user-attachments/assets/33b4bdc3-f1e9-4c2c-802a-818ec4ec76b5" />
+
 
 ## Result
 Thus,the given program executed Successsfully.
